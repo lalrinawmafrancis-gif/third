@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Third.com</title>
+    <!-- Tailwind CSS is used for styling. This script loads it from a CDN. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use the Inter font for a clean, modern look. -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: rgb(245, 245, 245);
+            color: oklab(32.109% 0 -0.00004);
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+    <!-- Main container for the entire page, centered with a max-width -->
+    <div class="max-w-7xl mx-auto bg-white shadow-lg">
+
+        <!-- Header section with navigation and search -->
+        <header class="p-4 flex items-center justify-between border-b border-gray-200">
+            <!-- Logo and download app link -->
+            <div class="flex items-center space-x-4">
+                <!-- This anchor tag links to the homepage (index.html) -->
+                <a href="index.html" class="text-blue-600 font-bold text-lg">Third E.com</a>
+                <a href="#" class="text-sm text-gray-500 hover:text-blue-600 hidden md:block">Visit Third E.com</a>
+            </div>
+
+            <!-- Main navigation links -->
+            <nav class="flex items-center space-x-6 text-sm text-gray-700 hidden lg:flex">
+                <!-- Links to our new pages -->
+                <a href="page1.html" class="hover:text-blue-600">New Arrivals</a>
+                <a href="page2.html" class="hover:text-blue-600">Deals</a>
+                <a href="#" class="hover:text-blue-600">Third</a>
+                <a href="#" class="hover:text-blue-600">About Third</a>
+                <a href="#" class="hover:text-blue-600">Third Care</a>
+                <a href="#" class="hover:text-blue-600">Promo</a>
+            </nav>
+
+            <!-- Search bar, sign up, and login buttons -->
+            <div class="flex items-center space-x-4">
+                <a href="#" class="text-sm text-gray-700 hidden sm:block hover:text-blue-600">Sign Up</a>
+                <a href="#" class="text-sm text-blue-600 font-semibold border border-blue-600 rounded-full px-4 py-1 hover:bg-blue-600 hover:text-black transition-colors duration-200">Login</a>
+            </div>
+        </header>
+
+        <!-- Search and category bar below the header -->
+        <div class="p-4 flex items-center justify-between space-x-4">
+            <!-- Category dropdown -->
+            <div class="relative w-48 hidden md:block">
+                <select class="w-full border rounded-full px-4 py-2 text-sm text-gray-700 appearance-none">
+                    <option>All Category</option>
+                    <option>Shoes</option>
+                    <option>Shirt</option>
+                    <option>Or Me 😉</option>
+                    <!-- Add more categories here if needed -->
+                </select>
+                <div class="absolute inset-y-0 right-0 flex items-center px-2 pointer-events-none">
+                    <svg class="w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+            </div>
+            <!-- Search input field -->
+            <div class="flex-grow relative">
+                <input type="text" placeholder="Search product or brand here..." class="w-full border rounded-full pl-10 pr-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
+                <svg class="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            </div>
+            <!-- User icons -->
+            <div class="flex items-center space-x-4">
+                <a href="#">
+                    <svg class="w-6 h-6 text-gray-500 hover:text-blue-600" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"></path></svg>
+                </a>
+                <a href="#">
+                    <svg class="w-6 h-6 text-gray-500 hover:text-blue-600" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2H10c0-1.1.9-2 2-2zm6 16H6V8h12v12z"></path></svg>
+                </a>
+                <a href="#">
+                    <svg class="w-6 h-6 text-gray-500 hover:text-blue-600" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.43 14.28c-.28-.28-.73-.28-1.01 0l-2.06 2.06c-1.04-.54-1.98-1.48-2.52-2.52l2.06-2.06c.28-.28.28-.73 0-1.01l-1.01-1.01c-.28-.28-.73-.28-1.01 0L9.88 9.88c-.28.28-.28.73 0 1.01l2.06 2.06c-1.04-.54-1.98-1.48-2.52-2.52l2.06-2.06c.28-.28.28-.73 0-1.01l-1.01-1.01c-.28-.28-.73-.28-1.01 0L6 14.88c-.28.28-.28.73 0 1.01l1.01 1.01c.28.28.73.28 1.01 0l2.06-2.06c1.04.54 1.98 1.48 2.52 2.52l-2.06 2.06c-.28.28-.28.73 0 1.01l1.01 1.01c.28.28.73.28 1.01 0l2.06-2.06c.28-.28.28-.73 0-1.01z"></path></svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Hero Section with a large banner and a "limited time offer" message -->
+        <div class="relative w-full h-80 bg-gray-200 overflow-hidden flex items-center justify-center p-8">
+            <!-- Background image (placeholder) with a large sale banner. -->
+            <!-- Note: In a real app, you would use a real image. -->
+            <img src="https://i.pinimg.com/1200x/32/96/f7/3296f77eb2e4f8544f9d4979560d9b2e.jpg" alt="Big Fashion Sale" class="absolute inset-0 w-full h-full object-cover opacity-70">
+            <div class="relative z-10 text-center text-black">
+                <h2 class="text-4xl font-bold mb-2">#Big Fashion Sale</h2>
+                <h1 class="text-6xl font-extrabold mb-4">Limited Time Offer! Up to 50% OFF!</h1>
+                <p class="text-xl">Redefine Your Everyday Style</p>
+                <!-- Dot navigation for the banner -->
+                <div class="flex justify-center mt-4 space-x-2">
+                    <span class="w-3 h-3 bg-white rounded-full"></span>
+                    <span class="w-3 h-3 bg-white rounded-full opacity-50"></span>
+                    <span class="w-3 h-3 bg-white rounded-full opacity-50"></span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Category icons section below the hero banner -->
+        <div class="bg-white p-6 md:p-10 flex flex-wrap justify-center md:justify-around items-center">
+            <!-- Individual category icon with text -->
+            <div class="flex flex-col items-center mx-4 my-2">
+                <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mb-2">
+                    <svg class="w-8 h-8 text-gray-700" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"></path></svg>
+                </div>
+                <span class="https://i.pinimg.com/736x/54/6e/13/546e1385142a63e9f7f2225ab3654522.jpg">T-Shirt</span>
+            </div>
+            <!-- Repeat for other categories -->
+            <div class="flex flex-col items-center mx-4 my-2">
+                <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mb-2">
+                    <svg class="w-8 h-8 text-gray-700" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-3.11 0-5.65 2.54-5.65 5.65v11.7c0 1.25.96 2.3 2.19 2.3h6.91c1.25 0 2.22-1.04 2.22-2.3V7.65C17.65 4.54 15.11 2 12 2zm-4.65 6.65c0-.64.51-1.15 1.15-1.15h.35v-1c0-1.72 1.4-3.12 3.12-3.12s3.12 1.4 3.12 3.12v1h.35c.64 0 1.15.51 1.15 1.15V19.3c0 .64-.51 1.15-1.15 1.15H7.35c-.64 0-1.15-.51-1.15-1.15V8.65z"></path></svg>
+                </div>
+                <span class="text-sm">Jacket</span>
+            </div>
+            <div class="flex flex-col items-center mx-4 my-2">
+                <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mb-2">
+                    <svg class="w-8 h-8 text-gray-700" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"></path></svg>
+                </div>
+                <span class="text-sm">Shirt</span>
+            </div>
+            <div class="flex flex-col items-center mx-4 my-2">
+                <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mb-2">
+                    <svg class="w-8 h-8 text-gray-700" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-3.11 0-5.65 2.54-5.65 5.65v11.7c0 1.25.96 2.3 2.19 2.3h6.91c1.25 0 2.22-1.04 2.22-2.3V7.65C17.65 4.54 15.11 2 12 2zm-4.65 6.65c0-.64.51-1.15 1.15-1.15h.35v-1c0-1.72 1.4-3.12 3.12-3.12s3.12 1.4 3.12 3.12v1h.35c.64 0 1.15.51 1.15 1.15V19.3c0 .64-.51 1.15-1.15 1.15H7.35c-.64 0-1.15-.51-1.15-1.15V8.65z"></path></svg>
+                </div>
+                <span class="text-sm">Jeans</span>
+            </div>
+            <div class="flex flex-col items-center mx-4 my-2">
+                <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mb-2">
+                    <svg class="w-8 h-8 text-gray-700" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-3.11 0-5.65 2.54-5.65 5.65v11.7c0 1.25.96 2.3 2.19 2.3h6.91c1.25 0 2.22-1.04 2.22-2.3V7.65C17.65 4.54 15.11 2 12 2zm-4.65 6.65c0-.64.51-1.15 1.15-1.15h.35v-1c0-1.72 1.4-3.12 3.12-3.12s3.12 1.4 3.12 3.12v1h.35c.64 0 1.15.51 1.15 1.15V19.3c0 .64-.51 1.15-1.15 1.15H7.35c-.64 0-1.15-.51-1.15-1.15V8.65z"></path></svg>
+                </div>
+                <span class="text-sm">Bag</span>
+            </div>
+            <div class="flex flex-col items-center mx-4 my-2">
+                <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mb-2">
+                    <svg class="w-8 h-8 text-gray-700" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-3.11 0-5.65 2.54-5.65 5.65v11.7c0 1.25.96 2.3 2.19 2.3h6.91c1.25 0 2.22-1.04 2.22-2.3V7.65C17.65 4.54 15.11 2 12 2zm-4.65 6.65c0-.64.51-1.15 1.15-1.15h.35v-1c0-1.72 1.4-3.12 3.12-3.12s3.12 1.4 3.12 3.12v1h.35c.64 0 1.15.51 1.15 1.15V19.3c0 .64-.51 1.15-1.15 1.15H7.35c-.64 0-1.15-.51-1.15-1.15V8.65z"></path></svg>
+                </div>
+                <span class="text-sm">Shoes</span>
+            </div>
+            <div class="flex flex-col items-center mx-4 my-2">
+                <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mb-2">
+                    <svg class="w-8 h-8 text-gray-700" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-3.11 0-5.65 2.54-5.65 5.65v11.7c0 1.25.96 2.3 2.19 2.3h6.91c1.25 0 2.22-1.04 2.22-2.3V7.65C17.65 4.54 15.11 2 12 2zm-4.65 6.65c0-.64.51-1.15 1.15-1.15h.35v-1c0-1.72 1.4-3.12 3.12-3.12s3.12 1.4 3.12 3.12v1h.35c.64 0 1.15.51 1.15 1.15V19.3c0 .64-.51 1.15-1.15 1.15H7.35c-.64 0-1.15-.51-1.15-1.15V8.65z"></path></svg>
+                </div>
+                <span class="text-sm">Watches</span>
+            </div>
+            <div class="flex flex-col items-center mx-4 my-2">
+                <div class="w-16 h-16 bg-gray-200 rounded-full flex items-center justify-center mb-2">
+                    <svg class="w-8 h-8 text-gray-700" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2c-3.11 0-5.65 2.54-5.65 5.65v11.7c0 1.25.96 2.3 2.19 2.3h6.91c1.25 0 2.22-1.04 2.22-2.3V7.65C17.65 4.54 15.11 2 12 2zm-4.65 6.65c0-.64.51-1.15 1.15-1.15h.35v-1c0-1.72 1.4-3.12 3.12-3.12s3.12 1.4 3.12 3.12v1h.35c.64 0 1.15.51 1.15 1.15V19.3c0 .64-.51 1.15-1.15 1.15H7.35c-.64 0-1.15-.51-1.15-1.15V8.65z"></path></svg>
+                </div>
+                <span class="text-sm">Cap</span>
+            </div>
+            <div class="flex flex-col items-center mx-4 my-2">
+                <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mb-2">
+                    <svg class="w-8 h-8 text-black" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 14.5h3.5v3.5H4zm5 0h3.5v3.5H9zm5 0h3.5v3.5H14zm-10-5h3.5v3.5H4zm5 0h3.5v3.5H9zm5 0h3.5v3.5H14zm-10-5h3.5v3.5H4zm5 0h3.5v3.5H9zm5 0h3.5v3.5H14z"></path></svg>
+                </div>
+                <span class="text-sm">All Category</span>
+                
+            </div>
+        </div>
+
+        <!-- Flash Sale section with a timer and product cards -->
+        <div class="bg-blue-100 p-6 md:p-10 flex flex-col md:flex-row items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <h3 class="text-2xl font-bold">Flash Sale</h3>
+                <!-- Timer icons and countdown -->
+                <div class="flex space-x-1 items-center">
+                    <div class="bg-white text-sm rounded px-2 py-1">08</div>
+                    <span class="text-red-500">:</span>
+                    <div class="bg-white text-sm rounded px-2 py-1">17</div>
+                    <span class="text-red-500">:</span>
+                    <div class="bg-white text-sm rounded px-2 py-1">56</div>
+                </div>
+            </div>
+            <!-- Navigation arrows for the flash sale items -->
+            <div class="flex items-center space-x-2 mt-4 md:mt-0">
+                <button class="w-8 h-8 rounded-full bg-white hover:bg-gray-200 transition-colors duration-200 flex items-center justify-center">
+                    <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                </button>
+                <button class="w-8 h-8 rounded-full bg-white hover:bg-gray-200 transition-colors duration-200 flex items-center justify-center">
+                    <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Flash Sale products grid -->
+        <div class="p-6 md:p-10 grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+            <!-- Example product card. You can duplicate this to add more products. -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                <!-- Product image with a heart icon for "add to wishlist" -->
+                <div class="relative">
+                    <img src="https://i.pinimg.com/1200x/a1/39/ec/a139ecb1bbf77714f995ab47d9d34487.jpg" alt="Product Image" class="w-full h-48 object-cover">
+
+                    <button class="absolute top-2 right-2 bg-white rounded-full p-2 shadow-md hover:bg-red-500 hover:text-white transition-colors duration-200">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                    </button>
+                </div>
+                <!-- Product details -->
+                <div class="p-4">
+                    <h4 class="text-sm font-semibold mb-1">Adidas Forum</h4>
+                    <div class="flex items-center space-x-1 mb-2">
+                        <span class="text-lg font-bold text-red-600">₹ 5000</span>
+                        <span class="text-xs text-gray-500 line-through">₹ 7500</span>
+                    </div>
+                    <!-- Sale percentage and progress bar -->
+                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                        <div class="w-16 h-2 bg-red-200 rounded-full">
+                            <div class="h-full bg-red-500 rounded-full w-2/3"></div>
+                        </div>
+                        <span>9/10 Sale</span>
+                    </div>
+                </div>
+            </div>
+            <!-- More product cards can be added here -->
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                <div class="relative">
+                    <img src="https://i.pinimg.com/1200x/d4/4b/12/d44b12a15c4b3e985cd197df70cc76a9.jpg" alt="Product Image" class="w-full h-48 object-cover">
+                    <button class="absolute top-2 right-2 bg-white rounded-full p-2 shadow-md hover:bg-red-500 hover:text-black transition-colors duration-200">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                    </button>
+                </div>
+                <div class="p-4">
+                    <h4 class="text-sm font-semibold mb-1">Nike Dunk Low</h4>
+                    <div class="flex items-center space-x-1 mb-2">
+                        <span class="text-lg font-bold text-red-600">₹ 7500</span>
+                        <span class="text-xs text-gray-500 line-through">₹ 10000</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                        <div class="w-16 h-2 bg-red-200 rounded-full">
+                            <div class="h-full bg-red-500 rounded-full w-3/4"></div>
+                        </div>
+                        <span>9/10 Sale</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                <div class="relative">
+                    <img src="https://i.pinimg.com/1200x/d2/c3/3a/d2c33a58c6e7820e0d06317cfb4e7e8a.jpg" alt="Product Image" class="w-full h-48 object-cover">
+                    <button class="absolute top-2 right-2 bg-white rounded-full p-2 shadow-md hover:bg-red-500 hover:text-black transition-colors duration-200">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                    </button>
+                </div>
+                <div class="p-4">
+                    <h4 class="text-sm font-semibold mb-1">New Balanca Sneaker</h4>
+                    <div class="flex items-center space-x-1 mb-2">
+                        <span class="text-lg font-bold text-red-600">₹ 2500</span>
+                        <span class="text-xs text-gray-500 line-through">₹4200</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                        <div class="w-16 h-2 bg-red-200 rounded-full">
+                            <div class="h-full bg-red-500 rounded-full w-1/2"></div>
+                        </div>
+                        <span>5/10 Sale</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                <div class="relative">
+                    <img src="https://i.pinimg.com/736x/2f/18/c3/2f18c3b1dccabca6cc72d95844128eff.jpg" alt="Product Image" class="w-full h-48 object-cover">
+                    <button class="absolute top-2 right-2 bg-white rounded-full p-2 shadow-md hover:bg-red-500 hover:text-black transition-colors duration-200">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                    </button>
+                </div>
+                <div class="p-4">
+                    <h4 class="text-sm font-semibold mb-1">Nike Football Boot</h4>
+                    <div class="flex items-center space-x-1 mb-2">
+                        <span class="text-lg font-bold text-red-600">₹ 2700</span>
+                        <span class="text-xs text-gray-500 line-through">₹ 6500</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                        <div class="w-16 h-2 bg-red-200 rounded-full">
+                            <div class="h-full bg-red-500 rounded-full w-2/3"></div>
+                        </div>
+                        <span>5/10 Sale</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                <div class="relative">
+                    <img src="https://i.pinimg.com/736x/5a/0b/ca/5a0bca8928ab25edf9c191cd6cbfc89c.jpg" alt="Product Image" class="w-full h-48 object-cover">
+                    <button class="absolute top-2 right-2 bg-white rounded-full p-2 shadow-md hover:bg-red-500 hover:text-black transition-colors duration-200">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                    </button>
+                </div>
+                <div class="p-4">
+                    <h4 class="text-sm font-semibold mb-1">Adidas Sport Shoes</h4>
+                    <div class="flex items-center space-x-1 mb-2">
+                        <span class="text-lg font-bold text-red-600">₹ 25000</span>
+                        <span class="text-xs text-gray-500 line-through">₹ 35000</span>
+                    </div>
+                    <div class="flex items-center space-x-2 text-xs text-gray-500">
+                        <div class="w-16 h-2 bg-red-200 rounded-full">
+                            <div class="h-full bg-red-500 rounded-full w-2/3"></div>
+                        </div>
+                        <span>9/10 Sale</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- "Todays For You!" section with a tabbed navigation -->
+        <div class="p-6 md:p-10">
+            <h3 class="text-xl font-bold mb-4">Todays For You!</h3>
+            <!-- Tabs for different categories -->
+            <div class="flex flex-wrap space-x-2 md:space-x-4 mb-6">
+                <button class="px-4 py-2 text-sm font-medium rounded-full bg-blue-600 text-black">Best Seller</button>
+                <button class="px-4 py-2 text-sm font-medium rounded-full bg-gray-200 text-gray-700 hover:bg-gray-300 transition-colors duration-200">Keep Stylish</button>
+                <button class="px-4 py-2 text-sm font-medium rounded-full bg-gray-200 text-gray-700 hover:bg-gray-300 transition-colors duration-200">Special Discount</button>
+                <button class="px-4 py-2 text-sm font-medium rounded-full bg-gray-200 text-gray-700 hover:bg-gray-300 transition-colors duration-200 hidden sm:block">Official Store</button>
+                <button class="px-4 py-2 text-sm font-medium rounded-full bg-gray-200 text-gray-700 hover:bg-gray-300 transition-colors duration-200 hidden sm:block">Coveted Product</button>
+            </div>
+            <!-- More product cards below the tabs -->
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+                <!-- Example product card, similar to the flash sale section. You can add more here. -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <div class="relative">
+                        <img src="https://i.pinimg.com/736x/6f/aa/42/6faa42e47afafd226501e4acd9ac1aec.jpg" alt="Product Image" class="w-full h-48 object-cover">
+                        <button class="absolute top-2 right-2 bg-white rounded-full p-2 shadow-md hover:bg-red-500 hover:text-black transition-colors duration-200">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                        </button>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="text-sm font-semibold mb-1">PSG Jersey</h4>
+                        <span class="text-lg font-bold text-gray-800">₹ 5000</span>
+                    </div>
+                </div>
+                <!-- Add more cards as needed -->
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <div class="relative">
+                        <img src="https://i.pinimg.com/1200x/a9/51/c2/a951c293a8d49e72c383e30aac395324.jpg" alt="Product Image" class="w-full h-48 object-cover">
+                        <button class="absolute top-2 right-2 bg-white rounded-full p-2 shadow-md hover:bg-red-500 hover:text-black transition-colors duration-200">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                        </button>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="text-sm font-semibold mb-1">Bercelona Jersey </h4>
+                        <span class="text-lg font-bold text-gray-800">₹ 2000</span>
+                    </div>
+                </div>
+                 <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <div class="relative">
+                        <img src="https://i.pinimg.com/736x/74/5f/10/745f109e9038bd939f1b714e1ff4255b.jpg" alt="Product Image" class="w-full h-48 object-cover">
+                        <button class="absolute top-2 right-2 bg-white rounded-full p-2 shadow-md hover:bg-red-500 hover:text-black transition-colors duration-200">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                        </button>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="text-sm font-semibold mb-1">Real Madrid gJersey</h4>
+                        <span class="text-lg font-bold text-gray-800">₹ 2500</span>
+                    </div>
+                </div>
+                 <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <div class="relative">
+                        <img src="https://i.pinimg.com/736x/83/85/0b/83850b603c5feaa7fa9fecafd012147a.jpg" alt="Product Image" class="w-full h-48 object-cover">
+                        <button class="absolute top-2 right-2 bg-white rounded-full p-2 shadow-md hover:bg-red-500 hover:text-black transition-colors duration-200">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                        </button>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="text-sm font-semibold mb-1">PSG Crazy Edition</h4>
+                        <span class="text-lg font-bold text-gray-800">₹ 3000</span>
+                    </div>
+                </div>
+                 <div class="bg-white rounded-lg shadow-md overflow-hidden transition-transform transform hover:scale-105">
+                    <div class="relative">
+                        <img src="https://i.pinimg.com/1200x/e0/10/37/e0103726ade38299821a14be5dfe4c05.jpg" alt="Product Image" class="w-full h-48 object-cover">
+                        <button class="absolute top-2 right-2 bg-white rounded-full p-2 shadow-md hover:bg-red-500 hover:text-black transition-colors duration-200">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg>
+                        </button>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="text-sm font-semibold mb-1">Maukin Jersey</h4>
+                        <span class="text-lg font-bold text-gray-800">₹ 2000</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
